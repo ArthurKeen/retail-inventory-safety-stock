@@ -1,0 +1,7 @@
+# retail-inventory-safety-stock — declared I/O (INV-5 cross-checks each against model.py)
+input: sku_id
+input: units_forecast_sku_day
+input: lead_time_days
+input: service_level_z
+output: safety_stock_units
+body_fingerprint: inventory-safety-stock-v1
